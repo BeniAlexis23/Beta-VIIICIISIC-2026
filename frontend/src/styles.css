@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ciisic-paper text-ciisic-ink antialiased;
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+@layer components {
+  .section-shell {
+    @apply mx-auto w-[min(1120px,calc(100%-36px))] py-20 md:py-24;
+  }
+
+  .eyebrow {
+    @apply mb-3 text-xs font-black uppercase tracking-normal text-ciisic-teal;
+  }
+
+  .button {
+    @apply inline-flex min-h-12 items-center justify-center rounded-md px-5 text-sm font-black transition;
+  }
+
+  .button-primary {
+    @apply bg-ciisic-red text-white hover:bg-red-700;
+  }
+
+  .button-secondary {
+    @apply border border-white/45 text-white hover:bg-white/10;
+  }
+
+  .button-dark {
+    @apply bg-ciisic-ink text-white hover:bg-slate-800;
+  }
+
+  .field {
+    @apply grid gap-2 text-sm font-black text-ciisic-ink;
+  }
+
+  .input {
+    @apply min-h-12 w-full rounded-md border border-slate-300 bg-white px-3 font-normal outline-none focus:border-ciisic-blue focus:ring-4 focus:ring-blue-600/15;
+  }
+}
